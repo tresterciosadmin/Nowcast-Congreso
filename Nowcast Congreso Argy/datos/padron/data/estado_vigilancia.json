@@ -2,14 +2,14 @@
   "diputados": {
     "huella": "27ac34ace707bf0f",
     "n": 257,
-    "ultima_corrida": "2026-11-30T23:46:14.676376+00:00",
+    "ultima_corrida": "2026-12-08T00:05:57.112452+00:00",
     "hash_raw": null,
-    "hash_visto_desde": "2026-11-30T23:46:14.676376+00:00"
+    "hash_visto_desde": "2026-12-08T00:05:57.112452+00:00"
   },
   "senado": {
     "huella": "648d1abba448dcd0",
     "n": 72,
-    "ultima_corrida": "2026-11-30T23:46:14.676376+00:00",
+    "ultima_corrida": "2026-12-08T00:05:57.112452+00:00",
     "hash_raw": "eec8b5d10dddf599",
     "hash_visto_desde": "2026-08-07T01:15:08.292550+00:00"
   }

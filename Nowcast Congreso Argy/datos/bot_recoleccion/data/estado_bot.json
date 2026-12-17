@@ -286,10 +286,31 @@
    "argentinadatos:diputados:6088",
    "argentinadatos:diputados:6089",
    "argentinadatos:diputados:6090",
-   "argentinadatos:diputados:6091"
+   "argentinadatos:diputados:6091",
+   "argentinadatos:diputados:6098",
+   "argentinadatos:diputados:6099",
+   "argentinadatos:diputados:6100",
+   "argentinadatos:diputados:6101",
+   "argentinadatos:diputados:6102",
+   "argentinadatos:diputados:6103",
+   "argentinadatos:diputados:6104",
+   "argentinadatos:diputados:6106",
+   "argentinadatos:diputados:6107",
+   "argentinadatos:diputados:6108",
+   "argentinadatos:diputados:6109",
+   "argentinadatos:diputados:6110",
+   "argentinadatos:diputados:6111",
+   "argentinadatos:diputados:6112",
+   "argentinadatos:diputados:6113",
+   "argentinadatos:diputados:6114",
+   "argentinadatos:diputados:6115",
+   "argentinadatos:diputados:6116",
+   "argentinadatos:diputados:6117",
+   "argentinadatos:diputados:6118",
+   "argentinadatos:diputados:6119"
   ],
-  "n": 156,
-  "ultima_revision": "2026-12-16"
+  "n": 177,
+  "ultima_revision": "2026-12-17"
  },
  "actas_senado_2025": {
   "ids": [
@@ -742,6 +763,6 @@
    "argentinadatos:senado:2915"
   ],
   "n": 294,
-  "ultima_revision": "2026-12-16"
+  "ultima_revision": "2026-12-17"
  }
 }

@@ -310,7 +310,7 @@
    "argentinadatos:diputados:6119"
   ],
   "n": 177,
-  "ultima_revision": "2026-12-17"
+  "ultima_revision": "2026-12-18"
  },
  "actas_senado_2025": {
   "ids": [
@@ -760,9 +760,40 @@
    "argentinadatos:senado:2912",
    "argentinadatos:senado:2913",
    "argentinadatos:senado:2914",
-   "argentinadatos:senado:2915"
+   "argentinadatos:senado:2915",
+   "argentinadatos:senado:2916",
+   "argentinadatos:senado:2917",
+   "argentinadatos:senado:2918",
+   "argentinadatos:senado:2919",
+   "argentinadatos:senado:2920",
+   "argentinadatos:senado:2921",
+   "argentinadatos:senado:2922",
+   "argentinadatos:senado:2923",
+   "argentinadatos:senado:2924",
+   "argentinadatos:senado:2925",
+   "argentinadatos:senado:2926",
+   "argentinadatos:senado:2927",
+   "argentinadatos:senado:2928",
+   "argentinadatos:senado:2929",
+   "argentinadatos:senado:2930",
+   "argentinadatos:senado:2931",
+   "argentinadatos:senado:2932",
+   "argentinadatos:senado:2933",
+   "argentinadatos:senado:2934",
+   "argentinadatos:senado:2935",
+   "argentinadatos:senado:2936",
+   "argentinadatos:senado:2937",
+   "argentinadatos:senado:2938",
+   "argentinadatos:senado:2939",
+   "argentinadatos:senado:2940",
+   "argentinadatos:senado:2941",
+   "argentinadatos:senado:2942",
+   "argentinadatos:senado:2943",
+   "argentinadatos:senado:2944",
+   "argentinadatos:senado:2945",
+   "argentinadatos:senado:2946"
   ],
-  "n": 294,
-  "ultima_revision": "2026-12-17"
+  "n": 325,
+  "ultima_revision": "2026-12-18"
  }
 }

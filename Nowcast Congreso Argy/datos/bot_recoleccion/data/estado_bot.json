@@ -1,7 +1,7 @@
 {
  "dae_normal": {
   "anio": 2026,
-  "numero": 96
+  "numero": 99
  },
  "tp_diputados": {
   "periodo": 144,
@@ -310,7 +310,7 @@
    "argentinadatos:diputados:6119"
   ],
   "n": 177,
-  "ultima_revision": "2026-12-19"
+  "ultima_revision": "2026-12-21"
  },
  "actas_senado_2025": {
   "ids": [
@@ -794,6 +794,6 @@
    "argentinadatos:senado:2946"
   ],
   "n": 325,
-  "ultima_revision": "2026-12-19"
+  "ultima_revision": "2026-12-21"
  }
 }

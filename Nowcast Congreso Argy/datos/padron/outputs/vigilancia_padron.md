@@ -1,4 +1,4 @@
-# Padrón vivo — 2026-12-21 19:58 UTC
+# Padrón vivo — 2026-12-28 21:13 UTC
 
 ## 🟡 Hay novedades en la composición
 
@@ -46,7 +46,7 @@ _Re-etiquetados por la fuente (10) — mismo linaje, distinto texto. NO es un pa
 
 ### SENADO
 - Bancas vigentes: **72** (esperadas 72) · padrón versionado: 72 · fuente: `archivo:raw_versionado`
-- 🟡 **padron_rancio** — nomina_senado.csv tiene 136 días y esta cámara no tiene bajador automático. Volver a exportarla a mano.
+- 🟡 **padron_rancio** — nomina_senado.csv tiene 143 días y esta cámara no tiene bajador automático. Volver a exportarla a mano.
 
 **Composición por linaje**
 
